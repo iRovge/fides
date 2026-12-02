@@ -165,3 +165,7 @@ legend{font-size:.66rem;letter-spacing:.28em;text-transform:uppercase;font-weigh
 @media(max-width:560px){.sb{grid-template-columns:1fr}}
 .people li{padding:20px 0}
 .sb .btn{width:100%}
+
+.sb .btn{padding:14px 10px;letter-spacing:.2em}
+.sb .btn b{display:block;font-weight:600}
+.sb .btn i{display:block;font-style:normal;font-size:.9rem;letter-spacing:.08em;margin-top:4px;opacity:.8}
