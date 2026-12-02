@@ -13,7 +13,7 @@ document.getElementById('year').textContent=new Date().getFullYear();
 document.getElementById('form').addEventListener('submit',e=>{
   e.preventDefault();
   const f=new FormData(e.target);
-  const [num,nombre]=f.get('lic').split('|');
+  const [num,nombre]=(e.submitter&&e.submitter.value||'6143570431|Ruy').split('|');
   const v=k=>(f.get(k)||'').trim();
   const msg=`Hola, Lic. ${nombre}. Me gustaría recibir informes.\n\nNombre: ${v('nombre')}\nEmpresa o proyecto: ${v('empresa')}\nServicio de interés: ${v('servicio')}\nCiudad: ${v('ciudad')}\nComentarios: ${v('comentarios')}`;
   const a=document.createElement('a');

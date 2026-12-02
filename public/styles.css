@@ -157,3 +157,11 @@ legend{font-size:.66rem;letter-spacing:.28em;text-transform:uppercase;font-weigh
 .opt input:focus-visible+span{outline:2px solid var(--cream);outline-offset:2px}
 .people{align-self:start;margin-top:30px}
 .contact{align-items:start}
+
+.send{display:grid;gap:12px;margin-top:6px}
+.send .sl{font-size:.66rem;letter-spacing:.28em;text-transform:uppercase;font-weight:500}
+.sb{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sb .btn{padding:16px 10px}
+@media(max-width:560px){.sb{grid-template-columns:1fr}}
+.people li{padding:20px 0}
+.sb .btn{width:100%}
