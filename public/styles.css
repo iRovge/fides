@@ -130,3 +130,18 @@ footer small{display:block;margin-top:40px;padding-top:24px;border-top:1px solid
   .hero .logo{width:96px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+
+/* Servicios (detalle) */
+.svc{display:grid;grid-template-columns:.9fr 1.4fr;gap:70px;padding:60px 0;border-bottom:1px solid var(--line)}
+.svc .n{font-family:var(--serif);color:var(--muted);display:block;margin-bottom:18px}
+.svc h3{font-size:clamp(1.9rem,3vw,2.5rem);margin-bottom:18px}
+.svc .tag{font-family:var(--serif);font-style:italic;font-size:1.3rem;line-height:1.4;color:var(--navy);margin:0}
+.lead2{font-size:1.08rem;color:var(--ink);margin-bottom:30px}
+.ben{list-style:none;border-top:1px solid var(--line);margin-bottom:28px}
+.ben li{display:grid;grid-template-columns:200px 1fr;gap:20px;padding:16px 0;border-bottom:1px solid var(--line);font-size:.95rem}
+.ben strong{font-family:var(--serif);font-weight:500;font-size:1.12rem;color:var(--navy)}
+.ben span{color:var(--muted)}
+.ideal{font-size:.95rem;color:var(--muted);margin-bottom:26px}
+.svc .more{display:inline-block}
+.cross{text-align:center;max-width:620px;margin:50px auto 0;font-family:var(--serif);font-style:italic;font-size:1.25rem;color:var(--navy)}
+@media(max-width:900px){.svc{grid-template-columns:1fr;gap:28px;padding:48px 0}.ben li{grid-template-columns:1fr;gap:4px}}
