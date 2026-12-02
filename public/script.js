@@ -21,6 +21,3 @@ document.getElementById('form').addEventListener('submit',e=>{
   a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();
 });
 
-// Oculta la barra flotante cuando ya se ve el formulario
-const bar=document.querySelector('.bar'),contacto=document.getElementById('contacto');
-if(bar&&contacto)new IntersectionObserver(es=>bar.classList.toggle('off',es[0].isIntersecting),{threshold:.15}).observe(contacto);
