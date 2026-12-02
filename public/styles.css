@@ -53,6 +53,9 @@ section{padding:110px 0}
 .row .n{font-family:var(--serif);font-size:1.1rem;color:var(--muted)}
 .row h3{font-size:clamp(1.6rem,2.8vw,2.2rem)}
 .row p{color:var(--muted);margin-bottom:14px}
+.row p.tag{font-family:var(--serif);font-size:1.25rem;color:var(--navy);line-height:1.35}
+.row p.what{font-size:.95rem}
+.lbl{display:block;font-size:.64rem;letter-spacing:.28em;text-transform:uppercase;color:var(--navy);font-weight:500;margin-bottom:4px}
 .row ul{list-style:none;font-size:.9rem;display:grid;gap:4px}
 .row li::before{content:"— ";color:var(--muted)}
 .row .more{font-size:.68rem;letter-spacing:.26em;text-transform:uppercase;font-weight:500;border-bottom:1px solid var(--navy);padding-bottom:4px;align-self:center;white-space:nowrap}
