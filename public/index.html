@@ -108,13 +108,16 @@
     <div class="reveal"><span class="eyebrow light">Empieza hoy</span><h2>Protege tu negocio. <em>Protege tu futuro.</em></h2>
       <p class="lead">Llena el formulario y elige a qué licenciado enviarlo por WhatsApp.</p></div>
     <form id="form" class="reveal">
-      <label>Nombre<input name="nombre" required autocomplete="name"></label>
-      <label>Empresa o proyecto<input name="empresa" autocomplete="organization"></label>
-      <label>Servicio de interés<select name="servicio"><option>Constitución de sociedades</option><option>Registro de marca ante el IMPI</option><option>Registro de derechos de autor</option><option>Otro</option></select></label>
-      <label>Ciudad<input name="ciudad" autocomplete="address-level2"></label>
-      <label>Comentarios<textarea name="comentarios"></textarea></label>
+      <h3 class="ft">Cuéntanos de tu proyecto</h3>
+      <p class="fs">Llena tus datos y elige con qué licenciado quieres hablar.</p>
+      <input name="nombre" placeholder="Tu nombre" aria-label="Tu nombre" required autocomplete="name">
+      <input name="empresa" placeholder="Empresa o proyecto" aria-label="Empresa o proyecto" autocomplete="organization">
+      <select name="servicio" aria-label="Servicio de interés" required><option value="" disabled selected>¿Qué servicio te interesa?</option><option>Constitución de sociedades</option><option>Registro de marca ante el IMPI</option><option>Registro de derechos de autor</option><option>Otro</option></select>
+      <input name="ciudad" placeholder="Ciudad" aria-label="Ciudad" autocomplete="address-level2">
+      <textarea name="comentarios" placeholder="Comentarios (opcional)" aria-label="Comentarios"></textarea>
       <div class="send"><span class="sl">Enviar por WhatsApp a:</span>
-        <div class="sb"><button class="btn inv" type="submit" value="6143570431|Ruy"><b>Lic. Ruy Fierro</b><i>614 357 0431</i></button><button class="btn inv" type="submit" value="6391289196|Jorge"><b>Lic. Jorge Carrillo</b><i>639 128 9196</i></button></div></div>
+        <div class="sb"><button class="btn" type="submit" value="6143570431|Ruy"><b>Lic. Ruy Fierro</b><i>614 357 0431</i></button><button class="btn" type="submit" value="6391289196|Jorge"><b>Lic. Jorge Carrillo</b><i>639 128 9196</i></button></div></div>
+      <p class="fn">Al enviar se abrirá WhatsApp con tu mensaje listo.</p>
     </form>
   </div>
 </section>
