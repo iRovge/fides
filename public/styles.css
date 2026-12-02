@@ -147,3 +147,13 @@ footer small{display:block;margin-top:34px;padding-top:24px;border-top:1px solid
 .people div a{font-size:1.05rem;letter-spacing:.04em;color:rgba(245,241,232,.85)}
 .people .btn{padding:13px 22px;white-space:nowrap}
 @media(max-width:560px){.people li{flex-direction:column;align-items:flex-start}.people .btn{width:100%}}
+
+fieldset{border:0;display:grid;gap:10px}
+legend{font-size:.66rem;letter-spacing:.28em;text-transform:uppercase;font-weight:500;margin-bottom:10px}
+.opt{display:block;text-transform:none;letter-spacing:normal;font-size:1rem;font-weight:400;cursor:pointer}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.opt span{display:block;padding:14px 18px;border:1px solid rgba(245,241,232,.4);transition:.2s}
+.opt input:checked+span{background:var(--cream);color:var(--navy);border-color:var(--cream)}
+.opt input:focus-visible+span{outline:2px solid var(--cream);outline-offset:2px}
+.people{align-self:start;margin-top:30px}
+.contact{align-items:start}

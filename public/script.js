@@ -9,3 +9,14 @@ menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>menu.classL
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 document.getElementById('year').textContent=new Date().getFullYear();
+
+document.getElementById('form').addEventListener('submit',e=>{
+  e.preventDefault();
+  const f=new FormData(e.target);
+  const [num,nombre]=f.get('lic').split('|');
+  const v=k=>(f.get(k)||'').trim();
+  const msg=`Hola, Lic. ${nombre}. Me gustaría recibir informes.\n\nNombre: ${v('nombre')}\nEmpresa o proyecto: ${v('empresa')}\nServicio de interés: ${v('servicio')}\nCiudad: ${v('ciudad')}\nComentarios: ${v('comentarios')}`;
+  const a=document.createElement('a');
+  a.href=`https://wa.me/52${num}?text=${encodeURIComponent(msg)}`;
+  a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();
+});
